@@ -6,7 +6,11 @@
   "inputs": [
     "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/manifest.json",
     "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/packages-lock.json",
-    "/var/home/LunarLyra/Unity/Hub/Editor/6000.5.8f1/Editor/Data/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
+    "/var/home/LunarLyra/Unity/Hub/Editor/6000.5.8f1/Editor/Data/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1",
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity/package.json",
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.classicrpg/package.json",
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake/package.json",
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.textanimator/package.json"
   ],
   "outputs": {
     "com.unity.2d.sprite@1.0.0": {
@@ -430,6 +434,42 @@
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
+    },
+    "dev.yarnspinner.unity@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity": {
+      "name": "dev.yarnspinner.unity",
+      "displayName": "Yarn Spinner",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "3.3.2",
+      "source": "embedded",
+      "testable": true
+    },
+    "dev.yarnspinner.unity.addons.classicrpg@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.classicrpg": {
+      "name": "dev.yarnspinner.unity.addons.classicrpg",
+      "displayName": "Classic RPG for Yarn Spinner",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.classicrpg",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "3.2.0",
+      "source": "embedded",
+      "testable": true
+    },
+    "dev.yarnspinner.unity.addons.snaaake@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake": {
+      "name": "dev.yarnspinner.unity.addons.snaaake",
+      "displayName": "Snaaake for Yarn Spinner",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "3.2.0",
+      "source": "embedded",
+      "testable": true
+    },
+    "dev.yarnspinner.unity.addons.textanimator@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.textanimator": {
+      "name": "dev.yarnspinner.unity.addons.textanimator",
+      "displayName": "Text Animator for Yarn Spinner",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.textanimator",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "3.1.0",
+      "source": "embedded",
+      "testable": true
     },
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",

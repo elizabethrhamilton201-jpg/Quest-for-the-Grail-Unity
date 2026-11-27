@@ -1,0 +1,15 @@
+warning AD0001: Analyzer 'Yarn.Analyser.Analyser' threw an exception of type 'System.IO.DirectoryNotFoundException' with message 'Could not find a part of the path '/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/ProjectSettings/Packages/dev.yarnspinner/YarnSpinner.Addons.ClassicRPG.generated.ysls.json'.'.
+Exception occurred with following context:
+Compilation: YarnSpinner.Addons.ClassicRPG
+
+System.IO.DirectoryNotFoundException: Could not find a part of the path '/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/ProjectSettings/Packages/dev.yarnspinner/YarnSpinner.Addons.ClassicRPG.generated.ysls.json'.
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.File.OpenHandle(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize)
+   at System.IO.File.WriteToFile(String path, FileMode mode, String contents, Encoding encoding)
+   at Yarn.Analyser.JSONWriter.WriteJSON(String assembly, String input, String folder, Boolean debugWrite)
+   at Yarn.Analyser.Analyser.NestedAnalyser.CompilationEndAction(CompilationAnalysisContext context)
+   at Microsoft.CodeAnalysis.Diagnostics.AnalyzerExecutor.ExecuteAndCatchIfThrows_NoLock[TArg](DiagnosticAnalyzer analyzer, Action`1 analyze, TArg argument, Nullable`1 info, CancellationToken cancellationToken)
+-----
+
+Suppress the following diagnostics to disable this analyzer: YS1000, YS1001, YS1002, YS1003, YS1004, YS1005, YS1006, YS1007, YS1008, YS1009, YS1010, YS1011, YS1012, YS1013, YS1014, YS1015, YS1016, YS1017, YS1018, YS1019, YS1020, YS1021, YS1022, YS1023, YS1024, YS1025, YS1026, YS1027
