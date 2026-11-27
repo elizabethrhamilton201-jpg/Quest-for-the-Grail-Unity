@@ -1,0 +1,61 @@
+﻿title: IntroScene
+
+---
+// A linear story progresses from one scene to the next.
+// Great for cutscenes, tutorials, or scripted sequences.
+
+<<jump Scene1>>
+===
+title: Scene1
+---
+The King has summoned you.
+You enter the throne room and take knee before your King.
+
+Arthur: Lancelot, welcome. Rise, my knight.
+
+You stand and turn to face your King.
+
+Arthur: Thank you for responding to my summons. I must entrust you with a grave task.
+
+Lancelot: What troubles ye, Highness?
+
+The King breaks eye contact, his gaze fallen. You are somewhat grateful for the reprieve.
+
+Arthur: I am afraid some great plague has taken root in our kingdom. Something devilish darkens the streets... I am afraid we have no cure in our own lands.
+
+You are not shocked to hear this. You had gathered word from other knights that something was amiss in Camelot, though the details elude you.
+
+Arthur: I must ask you to make a dangerous journey, Sir Lancelot. You must find the Grail to save our kingdom. 
+
+Your chest tightens. Leaving the kingdom is a source of anxiety you had hoped not to face.
+The King must have noticed your expression change, though you weren't aware of it yourself. He speaks - 
+
+Arthur: I know I am asking much of you. But our kingdom's survival depends on finding the Grail. Merlin cannot find any other cure for this curse. 
+Arthur: As my trusted knight, I know you will succeed. 
+
+You didn't realize you were holding your breath until you release it to speak.
+
+Lancelot: My King, I will always do thy bidding. But I need more information. What exactly is it that has brought us such woe?
+
+Arthur: Of course. You deserve to know. I am afraid that some of our citizens, and even some of our knights, have turned into dreadful monsters. 
+Arthur: The danger these monsters pose is inarguable. They are attacking their countrymen, blinded by some seething rage.
+Arthur: The Grail will be our salvation. You must bring it back at all costs. 
+
+You bow your head. 
+
+Lancelot: Of course, Your Highness. It shall be done.
+
+-> Continue
+    <<jump Scene2>>
+===
+title: Scene2
+---
+Arthur: You will find a fellow knight waiting for you in the woods outside the kingdom. Sir Gawaine will accompany you on your journey. 
+Arthur: They have the map Merlin unearthed that points to the Grail's last known location. 
+Arthur: Remember, do what you must to ensure you obtain the Grail. It is the only thing that can save us.
+Arthur: Godspeed, knight.
+
+You pack your supplies and set out to find Gawaine. They are a trusted colleague, and you feel slightly more at ease knowing you will have at least their familiar face join you on this journey. 
+You make haste to the forrest.
+
+===
