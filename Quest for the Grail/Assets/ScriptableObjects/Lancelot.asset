@@ -17,5 +17,5 @@ MonoBehaviour:
   BaseHealth: 10
   BaseStr: 5
   BaseInitiative: 5
-  MemberBattleVisualPrefab: {fileID: 3676153878529317088, guid: bdeef8d8041a3bd2d852520a5cd824a5, type: 3}
+  MemberBattleVisualPrefab: {fileID: 7648592550783152145, guid: bdeef8d8041a3bd2d852520a5cd824a5, type: 3}
   MemberOverworldVisualPrefab: {fileID: 2481671803333799192, guid: 25a309acf968b37069185697ea16c051, type: 3}

@@ -6,7 +6,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639226500370000000
+      ticks: 639318442190000000
     m_Hash: 1416181564
   m_LockFileStatus:
     m_FilePath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
@@ -15,7 +15,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639313812580000000
+      ticks: 639318442190000000
     m_Hash: 3666772974
 m_EmbeddedPackageManifests:
   m_ManifestsStatus:
@@ -663,10 +663,12 @@ m_ResolvedPackages:
     - 2.13.5
     - 2.13.6
     - 2.14.0
+    - 2.15.0
     compatible:
     - 2.13.5
     - 2.13.6
     - 2.14.0
+    - 2.15.0
     recommended: 2.13.6
     deprecated: []
   dependencies:
@@ -2268,6 +2270,7 @@ m_ResolvedPackages:
     - 1.9.11
     - 1.9.12
     - 1.9.13
+    - 2.0.0-exp.1
     compatible:
     - 1.9.12
     - 1.9.13

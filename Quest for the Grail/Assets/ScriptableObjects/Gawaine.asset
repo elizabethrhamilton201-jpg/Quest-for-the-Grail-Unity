@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6da4de784d52a0659a3319366e265435, type: 3}
+  m_Name: Gawaine
+  m_EditorClassIdentifier: Assembly-CSharp::PartyMemberInfo
+  MemberName: Gawaine
+  StartingLevel: 3
+  BaseHealth: 8
+  BaseStr: 6
+  BaseInitiative: 5
+  MemberBattleVisualPrefab: {fileID: 8993066112733669756, guid: bac49ce6b7e90ac54bd6983f94a4b2d4, type: 3}
+  MemberOverworldVisualPrefab: {fileID: 5114314895891493673, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}

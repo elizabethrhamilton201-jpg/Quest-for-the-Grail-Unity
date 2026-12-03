@@ -12,7 +12,7 @@ public class PartyManager : MonoBehaviour
 
     [SerializeField] private PartyMemberInfo defaultPartyMember;
 
-    private Vector3 playerPosition;
+    private static Vector3 playerPosition;
     private static GameObject instance;
 
     private void Awake()

@@ -32,6 +32,7 @@ public class JoinableCharacterScript : MonoBehaviour
         {
             if(currParty[i].MemberName == MemberToJoin.MemberName)
             {
+                Debug.Log("Member got");
                 gameObject.SetActive(false);
             }
         }
