@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2608b29f2419545f1b935e7f696326a3
+AssetOrigin:
+  serializedVersion: 1
+  productId: 319418
+  packageName: Yarn Spinner for Unity Samples
+  packageVersion: 3.3.0
+  assetPath: Packages/dev.yarnspinner.unity.samples/Shared Assets/Scripts/FindObjectWrapper.cs
+  uploadId: 1052728

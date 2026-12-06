@@ -10,7 +10,8 @@
     "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity/package.json",
     "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.classicrpg/package.json",
     "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake/package.json",
-    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.textanimator/package.json"
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.textanimator/package.json",
+    "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples/package.json"
   ],
   "outputs": {
     "com.unity.2d.sprite@1.0.0": {
@@ -471,6 +472,25 @@
       "source": "embedded",
       "testable": true
     },
+    "dev.yarnspinner.unity.samples@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples": {
+      "name": "dev.yarnspinner.unity.samples",
+      "displayName": "Yarn Spinner Samples",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "3.3.0",
+      "source": "embedded",
+      "testable": true
+    },
+    "com.unity.shadergraph@17.5.0": {
+      "name": "com.unity.shadergraph",
+      "displayName": "Shader Graph",
+      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Library/PackageCache/com.unity.shadergraph@d5dbee5c0619",
+      "fingerprint": "d5dbee5c06197dff2e5ece579ea6d0bc89b37c04",
+      "editorCompatibility": "6000.5.0a1",
+      "version": "17.5.0",
+      "source": "builtin",
+      "testable": false
+    },
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",
       "displayName": "Subsystems",
@@ -512,16 +532,6 @@
       "displayName": "Scriptable Render Pipeline Core",
       "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Library/PackageCache/com.unity.render-pipelines.core@9d29876d1f30",
       "fingerprint": "9d29876d1f3093202ee8aa9ca622f2f0396bcd51",
-      "editorCompatibility": "6000.5.0a1",
-      "version": "17.5.0",
-      "source": "builtin",
-      "testable": false
-    },
-    "com.unity.shadergraph@17.5.0": {
-      "name": "com.unity.shadergraph",
-      "displayName": "Shader Graph",
-      "resolvedPath": "/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Library/PackageCache/com.unity.shadergraph@d5dbee5c0619",
-      "fingerprint": "d5dbee5c06197dff2e5ece579ea6d0bc89b37c04",
       "editorCompatibility": "6000.5.0a1",
       "version": "17.5.0",
       "source": "builtin",

@@ -1,0 +1,20 @@
+﻿title: EncounterEwaine
+---
+You see a strange shadow in the distance. You and Gawaine both stop in your tracks.
+
+Gawaine: Hold, Lancelot. It's one of the monsters that's been plaguing the kingdom.
+
+This is the first you have encountered one of these monsters. You know they were once normal people, but something has twisted them into these grotesque creatures.
+
+Lancelot: Can we help them? 
+
+Gawaine: No. Without the Grail there is nothing we can do for them. Merlin has already tried everything he knows.
+
+Lancelot: What are we to do then? It blocks our path.
+
+Gawaine: We must end it's suffering. Come, we will do battle with the creature.
+
+You steel yourself. If this is what must be done, then so be it.
+
+<<load_boss_scene>>
+===

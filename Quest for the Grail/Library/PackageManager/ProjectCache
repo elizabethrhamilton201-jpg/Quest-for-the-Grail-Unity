@@ -15,8 +15,8 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639318442190000000
-    m_Hash: 3666772974
+      ticks: 639321632040000000
+    m_Hash: 3715230311
 m_EmbeddedPackageManifests:
   m_ManifestsStatus:
     /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity/package.json:
@@ -28,6 +28,15 @@ m_EmbeddedPackageManifests:
         serializedVersion: 2
         ticks: 639313812550000000
       m_Hash: 3911557673
+    /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples/package.json:
+      m_FilePath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
+        the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples/package.json
+      m_PathExists: 1
+      m_ContentTrackingEnabled: 1
+      m_ModificationDate:
+        serializedVersion: 2
+        ticks: 639321632030000000
+      m_Hash: 3277488833
     /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake/package.json:
       m_FilePath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
         the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.addons.snaaake/package.json
@@ -1180,10 +1189,12 @@ m_ResolvedPackages:
     - 1.19.0
     - 1.20.0
     - 1.20.1
+    - 1.20.2
     compatible:
     - 1.20.0
     - 1.20.1
-    recommended: 1.20.1
+    - 1.20.2
+    recommended: 1.20.2
     deprecated: []
   dependencies:
   - name: com.unity.modules.uielements
@@ -6036,6 +6047,252 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
+- packageId: dev.yarnspinner.unity.samples@file:/var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest
+    for the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples
+  testable: 1
+  isDirectDependency: 1
+  isInstalled: 1
+  version: 3.3.0
+  source: 3
+  resolvedPath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
+    the Grail Unity/Quest for the Grail/Packages/dev.yarnspinner.unity.samples
+  assetPath: Packages/dev.yarnspinner.unity.samples
+  name: dev.yarnspinner.unity.samples
+  displayName: Yarn Spinner Samples
+  author:
+    name: Yarn Spinner Pty Ltd
+    email: 
+    url: https://yarnspinner.dev
+  category: 
+  type: tool
+  description: Example scenes and tutorial content for Yarn Spinner. To install the
+    samples, click on the Samples tab in the Package Manager window.
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    recommended: 
+    deprecated: []
+  dependencies:
+  - name: dev.yarnspinner.unity
+    version: 3.3.0
+  - name: com.unity.shadergraph
+    version: 14.0.0
+  resolvedDependencies:
+  - name: dev.yarnspinner.unity
+    version: 3.3.2
+  - name: com.unity.shadergraph
+    version: 17.5.0
+  - name: com.unity.render-pipelines.core
+    version: 17.5.0
+  - name: com.unity.burst
+    version: 1.8.30
+  - name: com.unity.mathematics
+    version: 1.4.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.collections
+    version: 6.5.0
+  - name: com.unity.nuget.mono-cecil
+    version: 1.11.6
+  - name: com.unity.test-framework
+    version: 1.7.0
+  - name: com.unity.ext.nunit
+    version: 2.1.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.test-framework.performance
+    version: 3.5.0
+  - name: com.unity.modules.terrain
+    version: 1.0.0
+  - name: com.unity.searcher
+    version: 4.9.5
+  keywords:
+  - Dialogue
+  - Yarn
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    isUnityRegistry: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 0
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: https://docs.yarnspinner.dev/yarn-spinner-for-unity/samples
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 
+    minimumUnityVersion: 2022.3
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.shadergraph@17.5.0
+  testable: 0
+  isDirectDependency: 0
+  isInstalled: 1
+  version: 17.5.0
+  source: 2
+  resolvedPath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
+    the Grail Unity/Quest for the Grail/Library/PackageCache/com.unity.shadergraph@d5dbee5c0619
+  assetPath: Packages/com.unity.shadergraph
+  name: com.unity.shadergraph
+  displayName: Shader Graph
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: 
+  description: The Shader Graph package adds a visual Shader editing tool to Unity.
+    You can use this tool to create Shaders in a visual way instead of writing code.
+    Specific render pipelines can implement specific graph features. Currently, both
+    the High Definition Rendering Pipeline and the Universal Rendering Pipeline support
+    Shader Graph.
+  errors: []
+  versions:
+    all:
+    - 17.5.0
+    compatible:
+    - 17.5.0
+    recommended: 17.5.0
+    deprecated: []
+  dependencies:
+  - name: com.unity.render-pipelines.core
+    version: 17.5.0
+  - name: com.unity.searcher
+    version: 4.9.3
+  resolvedDependencies:
+  - name: com.unity.render-pipelines.core
+    version: 17.5.0
+  - name: com.unity.burst
+    version: 1.8.30
+  - name: com.unity.mathematics
+    version: 1.4.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.collections
+    version: 6.5.0
+  - name: com.unity.nuget.mono-cecil
+    version: 1.11.6
+  - name: com.unity.test-framework
+    version: 1.7.0
+  - name: com.unity.ext.nunit
+    version: 2.1.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.test-framework.performance
+    version: 3.5.0
+  - name: com.unity.modules.terrain
+    version: 1.0.0
+  - name: com.unity.searcher
+    version: 4.9.5
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    isUnityRegistry: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 17.5.0
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 1
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: d5dbee5c06197dff2e5ece579ea6d0bc89b37c04
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 17.5.0
+    minimumUnityVersion: 6000.5
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
 - packageId: com.unity.modules.subsystems@1.0.0
   testable: 0
   isDirectDependency: 0
@@ -6528,128 +6785,6 @@ m_ResolvedPackages:
   assetStore:
     productId: 
   fingerprint: 9d29876d1f3093202ee8aa9ca622f2f0396bcd51
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 17.5.0
-    minimumUnityVersion: 6000.5
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
-- packageId: com.unity.shadergraph@17.5.0
-  testable: 0
-  isDirectDependency: 0
-  isInstalled: 1
-  version: 17.5.0
-  source: 2
-  resolvedPath: /var/mnt/fe806f94-7a53-4fba-9db3-f294167e9808/GitRepos/Quest for
-    the Grail Unity/Quest for the Grail/Library/PackageCache/com.unity.shadergraph@d5dbee5c0619
-  assetPath: Packages/com.unity.shadergraph
-  name: com.unity.shadergraph
-  displayName: Shader Graph
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: 
-  description: The Shader Graph package adds a visual Shader editing tool to Unity.
-    You can use this tool to create Shaders in a visual way instead of writing code.
-    Specific render pipelines can implement specific graph features. Currently, both
-    the High Definition Rendering Pipeline and the Universal Rendering Pipeline support
-    Shader Graph.
-  errors: []
-  versions:
-    all:
-    - 17.5.0
-    compatible:
-    - 17.5.0
-    recommended: 17.5.0
-    deprecated: []
-  dependencies:
-  - name: com.unity.render-pipelines.core
-    version: 17.5.0
-  - name: com.unity.searcher
-    version: 4.9.3
-  resolvedDependencies:
-  - name: com.unity.render-pipelines.core
-    version: 17.5.0
-  - name: com.unity.burst
-    version: 1.8.30
-  - name: com.unity.mathematics
-    version: 1.4.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
-  - name: com.unity.collections
-    version: 6.5.0
-  - name: com.unity.nuget.mono-cecil
-    version: 1.11.6
-  - name: com.unity.test-framework
-    version: 1.7.0
-  - name: com.unity.ext.nunit
-    version: 2.1.0
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.test-framework.performance
-    version: 3.5.0
-  - name: com.unity.modules.terrain
-    version: 1.0.0
-  - name: com.unity.searcher
-    version: 4.9.5
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    isUnityRegistry: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 0
-  documentationUrl: 
-  hasRepository: 0
-  repository:
-    type: 
-    url: 
-    revision: 
-    path: 
-  unityLifecycle:
-    version: 17.5.0
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 0
-    deprecationMessage: 
-    isDiscoverable: 1
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: 
-  signature:
-    status: 0
-    reason: 
-    attestation:
-      format: 
-      publishingChannel: 
-      entitlementKeys: []
-      ownerOrgName: 
-      ownerOrgId: 
-      publisherName: 
-    errorCode: 
-  assetStore:
-    productId: 
-  fingerprint: d5dbee5c06197dff2e5ece579ea6d0bc89b37c04
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 17.5.0

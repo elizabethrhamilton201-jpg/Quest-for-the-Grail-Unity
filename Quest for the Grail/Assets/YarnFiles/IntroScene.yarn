@@ -56,6 +56,7 @@ Arthur: Remember, do what you must to ensure you obtain the Grail. It is the onl
 Arthur: Godspeed, knight.
 
 You pack your supplies and set out to find Gawaine. They are a trusted colleague, and you feel slightly more at ease knowing you will have at least their familiar face join you on this journey. 
-You make haste to the forrest.
+You make haste to the forest.
 
+<<load_overworld_scene>>
 ===

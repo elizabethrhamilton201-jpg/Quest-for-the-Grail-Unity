@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 108a4015bf27c477c977bcf0cd548688
+AssetOrigin:
+  serializedVersion: 1
+  productId: 319418
+  packageName: Yarn Spinner for Unity Samples
+  packageVersion: 3.3.0
+  assetPath: Packages/dev.yarnspinner.unity.samples/Samples~/CustomActions/Scripts/InventoryItem.cs
+  uploadId: 1052728

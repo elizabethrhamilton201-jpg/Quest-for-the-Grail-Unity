@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e6b2f5350fff84698aa7c50cfa7eaf95
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 6418180475301049370
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 319418
+  packageName: Yarn Spinner for Unity Samples
+  packageVersion: 3.3.0
+  assetPath: Packages/dev.yarnspinner.unity.samples/Samples~/CustomActions/Art/Eat.asset
+  uploadId: 1052728

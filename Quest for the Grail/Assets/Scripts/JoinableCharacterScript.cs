@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Yarn.Unity;
 
 public class JoinableCharacterScript : MonoBehaviour
 {
     public PartyMemberInfo MemberToJoin;
     [SerializeField] private GameObject interactPrompt;
+    [SerializeField] private DialogueRunner DialogueRunner;
 
     void Start()
     {
@@ -34,8 +36,8 @@ public class JoinableCharacterScript : MonoBehaviour
             {
                 Debug.Log("Member got");
                 gameObject.SetActive(false);
+                DialogueRunner.StartDialogue("RecruitGawaine");
             }
         }
     }
-
 }

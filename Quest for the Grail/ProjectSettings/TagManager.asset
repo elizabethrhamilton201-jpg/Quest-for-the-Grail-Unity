@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - NPCJoinable
+  - BossTrigger
   layers:
   - Default
   - TransparentFX
