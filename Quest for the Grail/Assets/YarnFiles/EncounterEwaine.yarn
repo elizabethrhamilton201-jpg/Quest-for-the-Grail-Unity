@@ -16,5 +16,5 @@ Gawaine: We must end it's suffering. Come, we will do battle with the creature.
 
 You steel yourself. If this is what must be done, then so be it.
 
-<<load_boss_scene>>
+<<load_battle_scene>>
 ===

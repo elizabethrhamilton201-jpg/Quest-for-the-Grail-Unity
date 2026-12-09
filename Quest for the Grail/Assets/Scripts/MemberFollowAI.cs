@@ -11,7 +11,6 @@ public class MemberFollowAI : MonoBehaviour
     private Animator anim;
     private SpriteRenderer spriteRenderer;
     private Vector3 scale;
-
     private const string IS_WALK_PARAM = "IsWalk";
 
     private void Awake()

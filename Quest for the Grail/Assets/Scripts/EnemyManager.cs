@@ -5,7 +5,12 @@ using UnityEngine;
 public class EnemyManager : MonoBehaviour
 {
     [SerializeField] private EnemyInfo[] allEnemies;
+    [SerializeField] private BossInfo[] allBosses;
     [SerializeField] private List<Enemy> currentEnemies;
+    [SerializeField] private List<Boss> currentBoss;
+    [SerializeField] PartyManager partyManager;
+    [SerializeField] EncounterSystem encounterSystem;
+    private BattleSystem battleSystem;
 
     private static GameObject instance;
 
@@ -27,16 +32,22 @@ public class EnemyManager : MonoBehaviour
 
     public void GenerateEnemiesByEncounter(Encounter[] encounters, int maxNumEnemies)
     {
+        List<PartyMember> currParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
         currentEnemies.Clear();
-        int numEnemies = Random.Range(1, maxNumEnemies +1);
-
-        for (int i = 0; i < numEnemies; i++)
+        if(BattleSystem.isBossFight == false)
         {
-            Encounter tempEncounter = encounters[Random.Range(0, encounters.Length)];
-            int level = Random.Range(tempEncounter.LevelMin, tempEncounter.LevelMax +1);
-            GenerateEnemyByName(tempEncounter.Enemy.EnemyName, level);
+            int numEnemies = Random.Range(1, maxNumEnemies +1);
+                for (int i = 0; i < numEnemies; i++)
+                {   
+                    Encounter tempEncounter = encounters[Random.Range(0, encounters.Length)];
+                    int level = Random.Range(tempEncounter.LevelMin, tempEncounter.LevelMax +1);
+                    GenerateEnemyByName(tempEncounter.Enemy.EnemyName, level);
+                }
         }
-
+        // else if(BattleSystem.isBossFight)
+        // {
+        //     GenerateBossByName("Ewaine");
+        // }
     }
 
     private void GenerateEnemyByName(string enemyName, int level)
@@ -62,15 +73,63 @@ public class EnemyManager : MonoBehaviour
         }
     }
 
+    public void GenerateBossEncounter(BossEncounter[] bossEncounters)
+    {   
+        //currentBoss.Clear();
+        BossEncounter tempBossEncounter = bossEncounters[Random.Range(0, bossEncounters.Length)];
+        GenerateBossByName(tempBossEncounter.Boss.BossName);
+    }
+
+    public void GenerateBossByName(string bossName)
+    {
+        for (int i = 0; i < allBosses.Length; i++)
+        {
+            if(bossName == allBosses[i].BossName)
+            {
+                Boss newBoss = new Boss();
+
+                newBoss.BossName = allBosses[i].BossName;
+                newBoss.Level = 1;
+                // float levelModifier = (LEVEL_MODIFIER * newBoss.Level);
+
+                newBoss.MaxHealth = Mathf.RoundToInt(allBosses[i].BaseHealth);
+                newBoss.CurrHealth = newBoss.MaxHealth;
+                newBoss.Strength = Mathf.RoundToInt(allBosses[i].BaseStr);
+                newBoss.Initiative = Mathf.RoundToInt(allBosses[i].BaseInitiative);
+                newBoss.EnemyVisualPrefab = allBosses[i].EnemyVisualPrefab;
+
+                currentBoss.Add(newBoss);
+            }
+        }
+    }
+
     public List<Enemy> GetCurrentEnemies()
     {
         return currentEnemies;
     }
+
+    public List<Boss> GetCurrentBoss()
+    {
+        return currentBoss;
+    }
+
 }
 [System.Serializable]
 public class Enemy
 {
     public string EnemyName;
+    public int Level;
+    public int CurrHealth;
+    public int MaxHealth;
+    public int Strength;
+    public int Initiative;
+    public GameObject EnemyVisualPrefab;
+}
+
+[System.Serializable]
+public class Boss
+{
+    public string BossName;
     public int Level;
     public int CurrHealth;
     public int MaxHealth;

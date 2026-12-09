@@ -5,6 +5,7 @@ using TMPro;
 
 public class CharacterManager : MonoBehaviour
 {
+    [SerializeField] private PartyManager partyManager;
     [SerializeField] private GameObject joinPopup;
     [SerializeField] private TextMeshProUGUI joinPopupText;
 
@@ -24,8 +25,8 @@ public class CharacterManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerControls.Player.Interact.performed += _ => Interact();
         SpawnOverworldMembers();
+        playerControls.Player.Interact.performed += _ => Interact();
     }
 
     private void OnEnable()
@@ -36,12 +37,6 @@ public class CharacterManager : MonoBehaviour
     private void OnDisable()
     {
         playerControls.Disable();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 
     private void Interact()
@@ -74,7 +69,7 @@ public class CharacterManager : MonoBehaviour
         {
             Destroy(overworldCharacters[i]);
         }
-        overworldCharacters.Clear();
+        // overworldCharacters.Clear();
         
         List<PartyMember> currentParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
 
@@ -94,7 +89,7 @@ public class CharacterManager : MonoBehaviour
                 // add the overworld character visual to the list
                 overworldCharacters.Add(playerVisual);
             }
-            else // any other will be a follower
+            else if(partyManager.currentParty.Count > 1 && partyManager.currentParty.Count < 3)// any other will be a follower
             {   
                 // get the followers spawn position
                 Vector3 positionToSpawn = transform.position;
@@ -109,6 +104,10 @@ public class CharacterManager : MonoBehaviour
                 // add the follower visual to our list
                 overworldCharacters.Add(tempFollower);
             }
+
+            // change to instantiate gawaine if in party
+
+            // instantiate gawaine at spawn point
         }
     }
 

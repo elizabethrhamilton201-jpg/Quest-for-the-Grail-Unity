@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Gawaine
   m_EditorClassIdentifier: Assembly-CSharp::PartyMemberInfo
   MemberName: Gawaine
-  StartingLevel: 3
-  BaseHealth: 8
+  StartingLevel: 1
+  BaseHealth: 18
   BaseStr: 6
   BaseInitiative: 5
   MemberBattleVisualPrefab: {fileID: 8993066112733669756, guid: bac49ce6b7e90ac54bd6983f94a4b2d4, type: 3}

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartyMemberInfo
   MemberName: Lancelot
   StartingLevel: 1
-  BaseHealth: 10
+  BaseHealth: 15
   BaseStr: 5
   BaseInitiative: 5
   MemberBattleVisualPrefab: {fileID: 7648592550783152145, guid: bdeef8d8041a3bd2d852520a5cd824a5, type: 3}

@@ -8,13 +8,12 @@ using UnityEngine;
 public class PartyManager : MonoBehaviour
 {
     [SerializeField] private PartyMemberInfo[] allMembers;
-    [SerializeField] private List<PartyMember> currentParty; 
-
+    [SerializeField] public List<PartyMember> currentParty; 
     [SerializeField] private PartyMemberInfo defaultPartyMember;
 
     private static Vector3 playerPosition;
     private static GameObject instance;
-
+    // public bool gawaineJoined = false;
     private void Awake()
     {
         if(instance != null)
@@ -24,7 +23,6 @@ public class PartyManager : MonoBehaviour
         else
         {
             instance = this.gameObject;
-            
         }
 
         AddMemberToPartyByName(defaultPartyMember.MemberName);
@@ -35,6 +33,7 @@ public class PartyManager : MonoBehaviour
     {
         for (int i = 0; i < allMembers.Length; i++)
         {
+
             if(allMembers[i].MemberName == memberName)
             {
                 PartyMember newPartyMember = new PartyMember();
@@ -48,6 +47,10 @@ public class PartyManager : MonoBehaviour
                 newPartyMember.MemberOverworldVisualPrefab = allMembers[i].MemberOverworldVisualPrefab;
 
                 currentParty.Add(newPartyMember);
+                // if(memberName == "Gawaine")
+                // {
+                //     gawaineJoined = true;
+                // }
             }
         }
     }

@@ -10,10 +10,10 @@ public class YarnCommands : MonoBehaviour
         UnityEngine.SceneManagement.SceneManager.LoadScene("OverworldScene");
     }
 
-    [YarnCommand("load_boss_scene")]
-    public static void LoadBossSceneCommand()
+    [YarnCommand("load_battle_scene")]
+    public static void LoadBattleSceneCommand()
     {
-        // Load the boss scene
-        UnityEngine.SceneManagement.SceneManager.LoadScene("BossScene");
+        // Load the battle scene
+        UnityEngine.SceneManagement.SceneManager.LoadScene("BattleScene");
     }
 }

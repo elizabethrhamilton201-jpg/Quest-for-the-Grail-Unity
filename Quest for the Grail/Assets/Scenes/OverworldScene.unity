@@ -380,72 +380,6 @@ Transform:
   - {fileID: 755981475}
   m_Father: {fileID: 1542703771}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &77501714
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1774318648}
-    m_Modifications:
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.28
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.369
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.002
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5114314895891493673, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_Name
-      value: GawaineOverworldVisual
-      objectReference: {fileID: 0}
-    - target: {fileID: 7155781588503157476, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
---- !u!4 &77501715 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2750533449207869956, guid: e974b4a64b1921f7fad3748c980c26f1, type: 3}
-  m_PrefabInstance: {fileID: 77501714}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &123897362
 GameObject:
   m_ObjectHideFlags: 0
@@ -1212,7 +1146,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!82 &358867811
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2129,6 +2063,8 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: f977d1534c32d9bf5b6d75cf0520a88b, type: 2}
     LevelMin: 1
     LevelMax: 5
+  bossesInScene:
+  - Boss: {fileID: 11400000, guid: 7f94104e3f64ce2969f8845cb92d0a4e, type: 2}
   maxNumEnemies: 3
 --- !u!4 &690801836
 Transform:
@@ -2139,7 +2075,7 @@ Transform:
   m_GameObject: {fileID: 690801834}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 960, y: 540, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7997,6 +7933,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1077678001492742161, guid: 66e673079665bd0cab61a4ffbde4fece, type: 3}
   m_PrefabInstance: {fileID: 1152262401}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1152845707
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1152845708}
+  - component: {fileID: 1152845709}
+  m_Layer: 0
+  m_Name: DialogueCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1152845708
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152845707}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1152845709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152845707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09b33f84ff41451658db66407fe210c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayOverworldDialogue
+  DialogueRunner: {fileID: 293828223}
 --- !u!1001 &1217262142
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8484,7 +8465,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyManager
   allEnemies:
   - {fileID: 11400000, guid: f977d1534c32d9bf5b6d75cf0520a88b, type: 2}
+  allBosses:
+  - {fileID: 11400000, guid: 7f94104e3f64ce2969f8845cb92d0a4e, type: 2}
   currentEnemies: []
+  currentBoss: []
+  triggerBossFight: {fileID: 1969937013}
+  partyManager: {fileID: 1352387149}
+  encounterSystem: {fileID: 690801835}
 --- !u!4 &1372053849
 Transform:
   m_ObjectHideFlags: 0
@@ -8886,7 +8873,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8309902628685535410, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: autoStart
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8309902628685535410, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: startNode
@@ -9673,7 +9660,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2067040694}
-  - {fileID: 77501715}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &1774318649
@@ -9712,6 +9698,10 @@ MonoBehaviour:
   MemberToJoin: {fileID: 11400000, guid: fdd0aebcc29d92a49a4e0242d5150e1e, type: 2}
   interactPrompt: {fileID: 2067040693}
   DialogueRunner: {fileID: 293828223}
+  partyManager: {fileID: 1352387149}
+  playOverworldDialogue: {fileID: 1152845709}
+  nonFollowGawaine: {fileID: 5114314895891493673, guid: ca003b925ce840086847f949dfcd015c, type: 3}
+  gawaineSpawn: {fileID: 1774318648}
 --- !u!1001 &1807161603
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9842,7 +9832,7 @@ GameObject:
   - component: {fileID: 1818585746}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9859,7 +9849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f1623dece3404eeda8de7741c3d6582, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  speed: 3
+  speed: 10
   anim: {fileID: 5027377051975839292, guid: 25a309acf968b37069185697ea16c051, type: 3}
   playerSprite: {fileID: 2718322654943407375, guid: 25a309acf968b37069185697ea16c051, type: 3}
   grassLayer:
@@ -9945,6 +9935,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7782f22f76abbf3e0a3510e9b92e3b5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
+  partyManager: {fileID: 1352387149}
   joinPopup: {fileID: 572577820}
   joinPopupText: {fileID: 1509271626}
 --- !u!1001 &1823681924
@@ -10572,6 +10563,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TriggerBossFight
   DialogueRunner: {fileID: 293828223}
+  enemyManager: {fileID: 1372053848}
+  encounterSystem: {fileID: 690801835}
+  battleSystem: {fileID: 0}
+  partyManager: {fileID: 1352387149}
 --- !u!1 &1976735122
 GameObject:
   m_ObjectHideFlags: 0
@@ -11048,10 +11043,12 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1542703771}
+  - {fileID: 1969937012}
   - {fileID: 1361347151}
   - {fileID: 123897364}
   - {fileID: 24942078}
   - {fileID: 1468267042}
+  - {fileID: 1152845708}
   - {fileID: 330585546}
   - {fileID: 358867812}
   - {fileID: 237167462}
@@ -11061,4 +11058,3 @@ SceneRoots:
   - {fileID: 1352387150}
   - {fileID: 1774318648}
   - {fileID: 1578585999}
-  - {fileID: 1969937012}

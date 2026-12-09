@@ -5,6 +5,10 @@ using Yarn.Unity;
 public class TriggerBossFight : MonoBehaviour
 {
     [SerializeField] private DialogueRunner DialogueRunner;
+    [SerializeField] EnemyManager enemyManager;
+    [SerializeField] EncounterSystem encounterSystem;
+    [SerializeField] BattleSystem battleSystem;
+    [SerializeField] PartyManager partyManager;
     private bool CheckIfGawaineRecruited()
     {
         List<PartyMember> currParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
@@ -20,9 +24,18 @@ public class TriggerBossFight : MonoBehaviour
     }
     public void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player") && CheckIfGawaineRecruited())
+        List<PartyMember> currParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
+        
+        if (other.CompareTag("Player") && currParty.Count >= 2)
         {
-            DialogueRunner.StartDialogue("EncounterEwaine");
+            DialogueRunner.RunDialogue("EncounterEwaine");
+            BattleSystem.isBossFight = true;
+            BossTriggered();
         }
+    }
+
+    public void BossTriggered()
+    {
+        encounterSystem.BossTriggered();
     }
 }

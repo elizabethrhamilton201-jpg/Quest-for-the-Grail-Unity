@@ -31,6 +31,7 @@ public class BattleSystem : MonoBehaviour
     private PartyManager partyManager;
     private EnemyManager enemyManager;
     private int currentPlayer;
+    public static bool isBossFight = false;
 
     private const string ACTION_MESSAGE = "'s Action:";
     private const string WIN_MESSAGE = "Your party won the battle!";
@@ -47,8 +48,17 @@ public class BattleSystem : MonoBehaviour
         partyManager = GameObject.FindAnyObjectByType<PartyManager>();
         enemyManager = GameObject.FindAnyObjectByType<EnemyManager>();
 
+        List<PartyMember> currParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
+
         CreatePartyEntities();
-        CreateEnemyEntities();
+        if(currParty.Count >= 2)
+        {
+            CreateBossEntity();
+        }
+        else
+        {
+            CreateEnemyEntities();
+        }
         ShowBattleMenu();
         DetermineBattleOrder();
     }
@@ -103,6 +113,7 @@ public class BattleSystem : MonoBehaviour
 
     private IEnumerator AttackRoutine(int i)
     {
+        List<PartyMember> currParty = GameObject.FindAnyObjectByType<PartyManager>().GetCurrentParty();
         // players turn
         if(allBattlers[i].IsPlayer == true)
         {
@@ -122,8 +133,16 @@ public class BattleSystem : MonoBehaviour
                 bottomText.text = string.Format("{0} defeated {1}", currAttacker.Name, currTarget.Name);
                 yield return new WaitForSeconds(TURN_DURATION);
                 enemyBattlers.Remove(currTarget);
-
-                if(enemyBattlers.Count <= 0)
+    
+                if(enemyBattlers.Count <= 0 && isBossFight)
+                {
+                    state = BattleState.Won;
+                    bottomText.text = WIN_MESSAGE;
+                    yield return new WaitForSeconds(TURN_DURATION);
+                    Debug.Log("Go to ending scene");
+                    SceneManager.LoadScene("EndingScene");
+                }
+                else if(enemyBattlers.Count <= 0 && isBossFight == false)
                 {
                    state = BattleState.Won;
                    bottomText.text = WIN_MESSAGE;
@@ -137,7 +156,6 @@ public class BattleSystem : MonoBehaviour
             // we know we won the battle
 
         }
-        
 
         // enemies turn 
         if(i< allBattlers.Count && allBattlers[i].IsPlayer == false)
@@ -251,6 +269,26 @@ public class BattleSystem : MonoBehaviour
 
             BattleVisuals tempBattleVisuals = Instantiate(currentEnemies[i].EnemyVisualPrefab, enemySpawnPoints[i].position, Quaternion.identity).GetComponent<BattleVisuals>();
             tempBattleVisuals.SetStartingValues(currentEnemies[i].MaxHealth, currentEnemies[i].MaxHealth, currentEnemies[i].Level);
+            tempEntity.BattleVisuals = tempBattleVisuals;
+
+            allBattlers.Add(tempEntity);
+            enemyBattlers.Add(tempEntity);
+        }
+    }
+
+    private void CreateBossEntity()
+    {
+        List<Boss> currentBoss = new List<Boss>();
+        currentBoss = enemyManager.GetCurrentBoss();
+
+        for (int i = 0; i < currentBoss.Count; i++)
+        {
+            BattleEntities tempEntity = new BattleEntities();
+
+            tempEntity.SetEntityValues(currentBoss[i].BossName, currentBoss[i].CurrHealth, currentBoss[i].MaxHealth, currentBoss[i].Initiative, currentBoss[i].Strength, currentBoss[i].Level, false);
+
+            BattleVisuals tempBattleVisuals = Instantiate(currentBoss[i].EnemyVisualPrefab, enemySpawnPoints[i].position, Quaternion.identity).GetComponent<BattleVisuals>();
+            tempBattleVisuals.SetStartingValues(currentBoss[i].MaxHealth, currentBoss[i].MaxHealth, currentBoss[i].Level);
             tempEntity.BattleVisuals = tempBattleVisuals;
 
             allBattlers.Add(tempEntity);
@@ -388,16 +426,24 @@ public class BattleSystem : MonoBehaviour
         // increment through party members 
         currentPlayer++;
 
-        if(currentPlayer >= playerBattlers.Count)
+        if(isBossFight)
         {
-            // start the battle
-            // Debug.Log("Start the Battle");
+            bottomText.text = "You cannot run from a boss fight!";
             StartCoroutine(BattleRoutine());
         }
         else
         {
-            enemySelectionMenu.SetActive(false);
-            ShowBattleMenu();
+            if(currentPlayer >= playerBattlers.Count)
+            {
+                // start the battle
+                // Debug.Log("Start the Battle");
+                StartCoroutine(BattleRoutine());
+            }
+            else
+            {
+                enemySelectionMenu.SetActive(false);
+                ShowBattleMenu();
+            }
         }
     }
 
